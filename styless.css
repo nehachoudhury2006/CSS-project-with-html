@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background-color: #fff;
+  /* box-shadow: 0 2px 5px rgba(0,0,0,0.05); */
+}
+.nav-links li a{
+    color: #333;
+    font-weight: 500;
+     text-decoration: none;
+     list-style: none
+}
+.logo{
+    font-weight: bold;
+    font-size: 1rem;
+}
+.username{
+background-color: rgb(146, 252, 252);
+color: rgb(67, 20, 197);
+border-radius: 10px;
+size-adjust: 10px 20px;
+font-weight: 500;
+font-size: 1.2rem;
+font-weight: bold;
+height: 2rem;
+
+}
+.hero{
+height: 200px;
+width: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 5%;
+height: calc(100vh - 80px); 
+  background-color: #f9f9f9;
+
+}
+.leftdiv{
+    flex-direction: column;
+    align-items: flex-start;
+    /* background-color: aqua; */
+    /* height: 300px;
+    width: 500px;  */
+}
+.leftdiv h1{
+    font-size: 3.5rem;
+
+}
+.leftdiv p {
+  color: #7e4343;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+.leftdiv button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.leftdiv button:hover {
+  background-color: #219150;
+}
+
+    
+
+.leftdiv, .rightdiv{
+    flex:1; 
+    display: flex;
+    height:400px;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    /* width: 1000px; */
+}
+.rightdiv{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.rightdiv img{
+  width: 80%;
+  max-height: 400px;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+
+/* .hero-leftx{
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: black;
+}
+
+.hero-left h1 {
+  font-size: 3rem;
+  color: #333;
+  margin-bottom: 1rem;
+} */
